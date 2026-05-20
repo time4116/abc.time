@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ABC Time",
+    "slug": "abc-time",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.abctime",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.yourname.abctime",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFEF5"
+      }
+    },
+    "plugins": []
+  }
+}

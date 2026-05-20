@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Personal / work in progress
+TODO/
+
+# Dependencies
+letterapp/node_modules/
+
+# Build artifacts
+letterapp/coverage/
+letterapp/dist/
+letterapp/build/
+Mobile_Game.zip
+Mobile\ Game/
+
+# Expo
+letterapp/.expo/
+.expo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+.github/
